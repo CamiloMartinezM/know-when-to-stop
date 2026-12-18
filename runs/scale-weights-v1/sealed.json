@@ -1,0 +1,18 @@
+{
+  "anchor_matches": 931,
+  "device": "NVIDIA GeForce RTX 5060",
+  "inputs": {
+    "runs/scale-detectors/sealed.json": "f9280cc85ecbe312ee744f08be04c21b9f3140e81a4f7d21c2b4ac0c7afd183e",
+    "runs/scale-inner-v1/bank/sealed.json": "e56e5f6f120b93c207c5256172a1d1430de3eaacecf354f84f90861fda4b57a5",
+    "runs/scale-inner-v1/fits.csv": "4a0dff05271094573e039689dc587d84a97969e0ef1f6b07867aa5f714cf0b4b",
+    "runs/scale-v1/maps/complete.json": "d9401cf9fddbc1187bc8570ba43c0268ce3e235a3ddd6be17c2daa6f0c76dfa7",
+    "src/scale_weight.py": "7c37ae20dd1519ad89c8195420645832a77ccfa55af5def4d03c1d84612aa7cf",
+    "src/scale_weight_bank.py": "e957590830faed850cb8e3c5b422911e8f760951bd61429e3bcca355816004df"
+  },
+  "outputs": {
+    "codes.npz": "8cac4e9b6b64f8af51752169bfb26303f81767c965e6e60c5c139392cd3bf442",
+    "index.csv": "ce0754d7927cc5544f739bc56d405c976450ef1ed4814f0f8ac492553377ffd0"
+  },
+  "plan": "f6e6d073364639545c2ff1b5feea059e4eb8fff340877a7f826f830009bf609f",
+  "rows": 399
+}

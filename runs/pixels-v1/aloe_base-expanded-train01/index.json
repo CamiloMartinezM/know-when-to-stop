@@ -1,0 +1,282 @@
+{
+  "arm": "aloe_base",
+  "blobs": {
+    "139e10f001e10b13eaae0434a02889b4d9ed9d6e480578247e064dab5d59bda5": "40af0cc914814f5ee36a7a741af66e251681206bd63791b9ab67cfb9d8075050",
+    "1e22df56a3a1210712fdd48568897e1887e0d70e5b23595f796a4393fd04c8a8": "88846c1afe214e33912d2cf0c0b6702f0363ca9ae8cfdf7fb4ea828dff01f502",
+    "25bb440eb893243e4f5cc8c1f972f638464edcf00460c73054529d3aa09b798a": "2e5e1c2947805823352c92986e889b59d3453d80cb224533f534ef988670c45c",
+    "291272da911b845e28ffe6482c9d5a4d693ae2caead568dd9cc13a4c1f7acabd": "635b664b7eb537692cf0b0eda33aea1efe8a38436f81e6565231e68421987873",
+    "4253724292c52bbc1e690c9bdd447f6d1f26c645d87361ca2d5264d1de89689b": "4847d0160104d0b6a87b366a2b9cef874cc525119db4c42231daf2c754d4f011",
+    "463a777c15f740023ecad854651130ecd5dd060a3db9405ec866a0b51b507fba": "a4bebb37ca6e1187ec854fa9e0ba46bc47be31e17fd3a696172590ae1c9da1a0",
+    "4fdf799517042b56c841f6c12aa830e2bbd0c9fe9d91de71a4cbb18f877204e2": "a6958e63987a5d3158da3c8c30198ae14f91c42b5ac6b5b06cc2dd079856a5ee",
+    "589267fae511df305458919d764961728c451162ebd418e1462cf320517c07ce": "2d6fa3a771976dffbd4f9bc5b6332b4c5d3ebdd72b1d10985486316d935ec2cf",
+    "5bbc5efcaa422c0c50939d397164212d60dba8947cf144934b618e0d1d4c7788": "b4008098fc0a33582e0299f647bfc53e375b818685e4efa8541f7491ca77596d",
+    "5cb98eff512242c174f1780eeced1cd798c8b8e03abd4b9ebb12ffddc5419322": "ec084e9f92a2cb7bbed1e5ac05b08df587b7d2a56282f13d6c886745e61c753c",
+    "6efbae2dc42eb7078c409816642a864fb4618c138b294f3b334bfe55de15be28": "074f9a9b3c5a15a06e8b52f0bd4de738631be183cb20fab5ba991b8c0afe978d",
+    "9ae3ad005520db7819ad587920693deadbf6fbd9887cecbba420878fc700d348": "75a2891c15ae33383a8aee2e8db62b75cfb886b3ba517681db25a2e3ffee65b5",
+    "a53de058d84c0c08cbcc2152c48301e9e94bd6dbcc50b080d5861c20b085c92b": "bd25c9da4e5556598f43c419c9b2ab8cdd630f325b736ff28ce179e6d14017c0",
+    "abcd28fae0313317ca670e6b31409d12c3726105195189f360a073d13fb44a3a": "0c68809347c406e42211638236119e95444bc6c9811faff22c1132fa215b6ce0",
+    "b6221e294bdf68129f4834a8b52421544ab4f4465ad3936308cb80f646fafe03": "1f4279d2ee6869b3865ed2973416b412b48ea9be8ba2b3ffbdf3ef06a5fdc9c9",
+    "c4558fbff5bb197b6cec4de859895c0ddf1e15528af6777198b22895db5e78f0": "c753f70d94fa943205a4b441560e482ac611d94bd786ebddefcb521ab738785e",
+    "dc6aaec41945fed0959f2dee884ba10eff57eeb27ede9fbdb3577a5d2040eae2": "9f2c857f10eeb225396873317d18a2b6ae6fd7a05dcd81b2940be9b68a5d209d",
+    "e7fc217472a2849971ab800dea9557d585758fd183f1a75b5cf642f36411b215": "90e4ab25f1779373bc3a69556fbf8e10ad018d30b2960df4cea8dc6b0a2d1341",
+    "eb06a593bd310c5a9b08083f008a130895526478dd2409d58e03d77dfe84920e": "67f1130ed6bfad007227d231300c5eeb7e23de62e7ae5de5cc095acce0e82213",
+    "ed4130479800497ffc0ca0ab245bee28165b2d6f82928e62002ca674c1a65227": "d51efec27b2254425ac3ca4a0674cb5b946a34558b0bf0d423d71328b2f6bb90"
+  },
+  "device": "NVIDIA GeForce RTX 5060",
+  "episodes": [
+    "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+    "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+    "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+    "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000"
+  ],
+  "fold": "01",
+  "inputs": [
+    {
+      "episode": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+      "id": 708,
+      "key": "1e22df56a3a1210712fdd48568897e1887e0d70e5b23595f796a4393fd04c8a8",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+      "id": 708,
+      "key": "b6221e294bdf68129f4834a8b52421544ab4f4465ad3936308cb80f646fafe03",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "smoothed",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+      "id": 707,
+      "key": "291272da911b845e28ffe6482c9d5a4d693ae2caead568dd9cc13a4c1f7acabd",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_high"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+      "id": 706,
+      "key": "5cb98eff512242c174f1780eeced1cd798c8b8e03abd4b9ebb12ffddc5419322",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+      "id": 705,
+      "key": "139e10f001e10b13eaae0434a02889b4d9ed9d6e480578247e064dab5d59bda5",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_high"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+      "id": 312,
+      "key": "9ae3ad005520db7819ad587920693deadbf6fbd9887cecbba420878fc700d348",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+      "id": 312,
+      "key": "ed4130479800497ffc0ca0ab245bee28165b2d6f82928e62002ca674c1a65227",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "smoothed",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+      "id": 311,
+      "key": "5bbc5efcaa422c0c50939d397164212d60dba8947cf144934b618e0d1d4c7788",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_high"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+      "id": 310,
+      "key": "dc6aaec41945fed0959f2dee884ba10eff57eeb27ede9fbdb3577a5d2040eae2",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+      "id": 309,
+      "key": "c4558fbff5bb197b6cec4de859895c0ddf1e15528af6777198b22895db5e78f0",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_high"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+      "id": 702,
+      "key": "6efbae2dc42eb7078c409816642a864fb4618c138b294f3b334bfe55de15be28",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+      "id": 702,
+      "key": "25bb440eb893243e4f5cc8c1f972f638464edcf00460c73054529d3aa09b798a",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "smoothed",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+      "id": 701,
+      "key": "4253724292c52bbc1e690c9bdd447f6d1f26c645d87361ca2d5264d1de89689b",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_high"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+      "id": 700,
+      "key": "eb06a593bd310c5a9b08083f008a130895526478dd2409d58e03d77dfe84920e",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+      "id": 699,
+      "key": "e7fc217472a2849971ab800dea9557d585758fd183f1a75b5cf642f36411b215",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_high"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+      "id": 306,
+      "key": "abcd28fae0313317ca670e6b31409d12c3726105195189f360a073d13fb44a3a",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+      "id": 306,
+      "key": "4fdf799517042b56c841f6c12aa830e2bbd0c9fe9d91de71a4cbb18f877204e2",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "smoothed",
+      "view": "bse_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+      "id": 305,
+      "key": "589267fae511df305458919d764961728c451162ebd418e1462cf320517c07ce",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "bse_high"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+      "id": 304,
+      "key": "a53de058d84c0c08cbcc2152c48301e9e94bd6dbcc50b080d5861c20b085c92b",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_low"
+    },
+    {
+      "episode": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+      "id": 303,
+      "key": "463a777c15f740023ecad854651130ecd5dd060a3db9405ec866a0b51b507fba",
+      "official": true,
+      "sample": "Q980_9h_AC",
+      "variant": "raw",
+      "view": "se_high"
+    }
+  ],
+  "parent_sha256": "a933f0968d5601b4d92c2c4c62f6b10404d27636cef80855e248477d8f391832",
+  "pool": "expanded",
+  "schema": "pixels-v1",
+  "seconds": 19.109000000054948,
+  "software": {
+    "cuda": "13.2",
+    "cudnn": 92400,
+    "torch": "2.14.1+cu132"
+  },
+  "source": {
+    "infer.py": "b1c66fd38d9c835f38ca904cdab775749a53a4506017466cb510fed31a24b4ca",
+    "measure.py": "66b2873b6df640a6495050ef83f1434d668d6508311c73587a899e0a6a258e81",
+    "network.py": "411188519ae76028072caa32dcf8fe5458d46b0decbd5dcc3ab0ef456ae8cfd8"
+  },
+  "training": [
+    {
+      "arm": "aloe_base",
+      "device": "NVIDIA RTX A6000",
+      "fields": 8,
+      "first_loss": 0.9688077569007874,
+      "fit_seconds": 38.819554620888084,
+      "images": 518,
+      "last_loss": 0.2497461587190628,
+      "peak_allocated": 4034101760,
+      "pool": "expanded",
+      "seed": 1701,
+      "sha_record": "6904a481cdd8cf9686bfc256be3a9a9c61bb7d96af1e468776e3ba4c23a790da",
+      "sha_schedule": "dcbefce0facb76bacb32764ad919111b9a7ee19ba692071c5ba61b941c199791",
+      "sha_weights": "17b2e0a600fa68a8e50e9c5df81cd37cddb77e15fe6cc2c77f17329be8572a59",
+      "training_specimens": "01",
+      "updates": 384
+    },
+    {
+      "arm": "aloe_base",
+      "device": "NVIDIA RTX A6000",
+      "fields": 8,
+      "first_loss": 0.9629877805709839,
+      "fit_seconds": 38.91330701299012,
+      "images": 518,
+      "last_loss": 0.14194941520690918,
+      "peak_allocated": 4034101760,
+      "pool": "expanded",
+      "seed": 1702,
+      "sha_record": "db4ff49b3b1f1eb69a0d7dd107d80bd1965df9f4b15c225bf1d1fba2ff586433",
+      "sha_schedule": "5ad6af33cc143ff94412612fbd7e0326029ee779db488c709d7bcb376944188e",
+      "sha_weights": "03f5455487fc7a1c83cfcf15756d74807795b644a1cf6e0e9277c112b339aef5",
+      "training_specimens": "01",
+      "updates": 384
+    },
+    {
+      "arm": "aloe_base",
+      "device": "NVIDIA RTX A6000",
+      "fields": 8,
+      "first_loss": 0.9422899484634399,
+      "fit_seconds": 38.7756559709087,
+      "images": 518,
+      "last_loss": 0.0774805024266243,
+      "peak_allocated": 4034101760,
+      "pool": "expanded",
+      "seed": 1703,
+      "sha_record": "7f6b95a60e7a9f7ff3525ecbc5ed96729f02891f38644b7d3676db3057db7341",
+      "sha_schedule": "9a59e0e7e26c657c7a99419ea79eb8a8a0f1aec30df796e44013b591b9530e25",
+      "sha_weights": "1da3885b361842d59c995ae463344a847bce172a5965f0b25f264c50e9dbb710",
+      "training_specimens": "01",
+      "updates": 384
+    }
+  ]
+}

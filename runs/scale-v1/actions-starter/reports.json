@@ -1,0 +1,1142 @@
+[
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.6371612548828125,
+      "b": 0.5886116027832031,
+      "midpoint": 0.6128864288330078,
+      "radius_pp": 2.4274826049804688
+    },
+    "before": {
+      "a": 0.6371612548828125,
+      "b": 0.5886116027832031,
+      "midpoint": 0.6128864288330078,
+      "radius_pp": 2.4274826049804688
+    },
+    "case": "AsCast_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "12",
+    "image_ids": [
+      636
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.6128864288330078,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.6371612548828125,
+      "b": 0.5886116027832031,
+      "midpoint": 0.6128864288330078,
+      "radius_pp": 2.4274826049804688
+    },
+    "before": {
+      "a": 0.6371612548828125,
+      "b": 0.5886116027832031,
+      "midpoint": 0.6128864288330078,
+      "radius_pp": 2.4274826049804688
+    },
+    "case": "AsCast_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "12",
+    "image_ids": [
+      636
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.6128864288330078,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.6390533447265625,
+      "b": 0.6255760192871094,
+      "midpoint": 0.6323146820068359,
+      "radius_pp": 0.6738662719726562
+    },
+    "before": {
+      "a": 0.6371612548828125,
+      "b": 0.5886116027832031,
+      "midpoint": 0.6128864288330078,
+      "radius_pp": 2.4274826049804688
+    },
+    "case": "AsCast_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 629145.6,
+    "fold": "12",
+    "image_ids": [
+      636,
+      634
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.6323146820068359,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "AsCast_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.4481048583984375,
+      "b": 0.4585151672363281,
+      "midpoint": 0.4533100128173828,
+      "radius_pp": 0.5205154418945312
+    },
+    "before": {
+      "a": 0.4481048583984375,
+      "b": 0.4585151672363281,
+      "midpoint": 0.4533100128173828,
+      "radius_pp": 0.5205154418945312
+    },
+    "case": "AsCast_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "12",
+    "image_ids": [
+      240
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.4533100128173828,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.4481048583984375,
+      "b": 0.4585151672363281,
+      "midpoint": 0.4533100128173828,
+      "radius_pp": 0.5205154418945312
+    },
+    "before": {
+      "a": 0.4481048583984375,
+      "b": 0.4585151672363281,
+      "midpoint": 0.4533100128173828,
+      "radius_pp": 0.5205154418945312
+    },
+    "case": "AsCast_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "12",
+    "image_ids": [
+      240
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.4533100128173828,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.4248504638671875,
+      "b": 0.43968963623046875,
+      "midpoint": 0.4322700500488281,
+      "radius_pp": 0.7419586181640625
+    },
+    "before": {
+      "a": 0.4481048583984375,
+      "b": 0.4585151672363281,
+      "midpoint": 0.4533100128173828,
+      "radius_pp": 0.5205154418945312
+    },
+    "case": "AsCast_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 1048576.0,
+    "fold": "12",
+    "image_ids": [
+      240,
+      238
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.4322700500488281,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "AsCast_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.404754638671875,
+      "b": 0.382110595703125,
+      "midpoint": 0.3934326171875,
+      "radius_pp": 1.1322021484375
+    },
+    "before": {
+      "a": 0.404754638671875,
+      "b": 0.382110595703125,
+      "midpoint": 0.3934326171875,
+      "radius_pp": 1.1322021484375
+    },
+    "case": "AsCast_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "12",
+    "image_ids": [
+      630
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.3934326171875,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.404754638671875,
+      "b": 0.382110595703125,
+      "midpoint": 0.3934326171875,
+      "radius_pp": 1.1322021484375
+    },
+    "before": {
+      "a": 0.404754638671875,
+      "b": 0.382110595703125,
+      "midpoint": 0.3934326171875,
+      "radius_pp": 1.1322021484375
+    },
+    "case": "AsCast_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "12",
+    "image_ids": [
+      630
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.3934326171875,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.3666534423828125,
+      "b": 0.359893798828125,
+      "midpoint": 0.36327362060546875,
+      "radius_pp": 0.337982177734375
+    },
+    "before": {
+      "a": 0.404754638671875,
+      "b": 0.382110595703125,
+      "midpoint": 0.3934326171875,
+      "radius_pp": 1.1322021484375
+    },
+    "case": "AsCast_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 629145.6,
+    "fold": "12",
+    "image_ids": [
+      630,
+      628
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.36327362060546875,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "AsCast_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.375274658203125,
+      "b": 0.3056144714355469,
+      "midpoint": 0.34044456481933594,
+      "radius_pp": 3.4830093383789062
+    },
+    "before": {
+      "a": 0.375274658203125,
+      "b": 0.3056144714355469,
+      "midpoint": 0.34044456481933594,
+      "radius_pp": 3.4830093383789062
+    },
+    "case": "AsCast_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "12",
+    "image_ids": [
+      234
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.34044456481933594,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.375274658203125,
+      "b": 0.3056144714355469,
+      "midpoint": 0.34044456481933594,
+      "radius_pp": 3.4830093383789062
+    },
+    "before": {
+      "a": 0.375274658203125,
+      "b": 0.3056144714355469,
+      "midpoint": 0.34044456481933594,
+      "radius_pp": 3.4830093383789062
+    },
+    "case": "AsCast_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "12",
+    "image_ids": [
+      234
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.34044456481933594,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "AsCast_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.3097076416015625,
+      "b": 0.2807197570800781,
+      "midpoint": 0.2952136993408203,
+      "radius_pp": 1.4493942260742188
+    },
+    "before": {
+      "a": 0.375274658203125,
+      "b": 0.3056144714355469,
+      "midpoint": 0.34044456481933594,
+      "radius_pp": 3.4830093383789062
+    },
+    "case": "AsCast_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 1048576.0,
+    "fold": "12",
+    "image_ids": [
+      234,
+      232
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.2952136993408203,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "AsCast_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "AsCast",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.412933349609375,
+      "b": 0.41656494140625,
+      "midpoint": 0.4147491455078125,
+      "radius_pp": 0.18157958984375
+    },
+    "before": {
+      "a": 0.412933349609375,
+      "b": 0.41656494140625,
+      "midpoint": 0.4147491455078125,
+      "radius_pp": 0.18157958984375
+    },
+    "case": "Q980_0h_WC_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "02",
+    "image_ids": [
+      672
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.4147491455078125,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.412933349609375,
+      "b": 0.41656494140625,
+      "midpoint": 0.4147491455078125,
+      "radius_pp": 0.18157958984375
+    },
+    "before": {
+      "a": 0.412933349609375,
+      "b": 0.41656494140625,
+      "midpoint": 0.4147491455078125,
+      "radius_pp": 0.18157958984375
+    },
+    "case": "Q980_0h_WC_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "02",
+    "image_ids": [
+      672
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.4147491455078125,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.4018707275390625,
+      "b": 0.4084587097167969,
+      "midpoint": 0.4051647186279297,
+      "radius_pp": 0.32939910888671875
+    },
+    "before": {
+      "a": 0.412933349609375,
+      "b": 0.41656494140625,
+      "midpoint": 0.4147491455078125,
+      "radius_pp": 0.18157958984375
+    },
+    "case": "Q980_0h_WC_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 629145.6,
+    "fold": "02",
+    "image_ids": [
+      672,
+      670
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.4051647186279297,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_0h_WC_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.394805908203125,
+      "b": 0.3992805480957031,
+      "midpoint": 0.39704322814941406,
+      "radius_pp": 0.22373199462890625
+    },
+    "before": {
+      "a": 0.394805908203125,
+      "b": 0.3992805480957031,
+      "midpoint": 0.39704322814941406,
+      "radius_pp": 0.22373199462890625
+    },
+    "case": "Q980_0h_WC_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "02",
+    "image_ids": [
+      276
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.39704322814941406,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.394805908203125,
+      "b": 0.3992805480957031,
+      "midpoint": 0.39704322814941406,
+      "radius_pp": 0.22373199462890625
+    },
+    "before": {
+      "a": 0.394805908203125,
+      "b": 0.3992805480957031,
+      "midpoint": 0.39704322814941406,
+      "radius_pp": 0.22373199462890625
+    },
+    "case": "Q980_0h_WC_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "02",
+    "image_ids": [
+      276
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.39704322814941406,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.3937530517578125,
+      "b": 0.3992195129394531,
+      "midpoint": 0.3964862823486328,
+      "radius_pp": 0.27332305908203125
+    },
+    "before": {
+      "a": 0.394805908203125,
+      "b": 0.3992805480957031,
+      "midpoint": 0.39704322814941406,
+      "radius_pp": 0.22373199462890625
+    },
+    "case": "Q980_0h_WC_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 1048576.0,
+    "fold": "02",
+    "image_ids": [
+      276,
+      274
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.3964862823486328,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_0h_WC_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.23883056640625,
+      "b": 0.23583984375,
+      "midpoint": 0.237335205078125,
+      "radius_pp": 0.1495361328125
+    },
+    "before": {
+      "a": 0.23883056640625,
+      "b": 0.23583984375,
+      "midpoint": 0.237335205078125,
+      "radius_pp": 0.1495361328125
+    },
+    "case": "Q980_0h_WC_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "02",
+    "image_ids": [
+      666
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.237335205078125,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.23883056640625,
+      "b": 0.23583984375,
+      "midpoint": 0.237335205078125,
+      "radius_pp": 0.1495361328125
+    },
+    "before": {
+      "a": 0.23883056640625,
+      "b": 0.23583984375,
+      "midpoint": 0.237335205078125,
+      "radius_pp": 0.1495361328125
+    },
+    "case": "Q980_0h_WC_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "02",
+    "image_ids": [
+      666
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.237335205078125,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.235595703125,
+      "b": 0.2288055419921875,
+      "midpoint": 0.23220062255859375,
+      "radius_pp": 0.339508056640625
+    },
+    "before": {
+      "a": 0.23883056640625,
+      "b": 0.23583984375,
+      "midpoint": 0.237335205078125,
+      "radius_pp": 0.1495361328125
+    },
+    "case": "Q980_0h_WC_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 629145.6,
+    "fold": "02",
+    "image_ids": [
+      666,
+      664
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.23220062255859375,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_0h_WC_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.2928619384765625,
+      "b": 0.27262115478515625,
+      "midpoint": 0.2827415466308594,
+      "radius_pp": 1.0120391845703125
+    },
+    "before": {
+      "a": 0.2928619384765625,
+      "b": 0.27262115478515625,
+      "midpoint": 0.2827415466308594,
+      "radius_pp": 1.0120391845703125
+    },
+    "case": "Q980_0h_WC_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "02",
+    "image_ids": [
+      270
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.2827415466308594,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.2928619384765625,
+      "b": 0.27262115478515625,
+      "midpoint": 0.2827415466308594,
+      "radius_pp": 1.0120391845703125
+    },
+    "before": {
+      "a": 0.2928619384765625,
+      "b": 0.27262115478515625,
+      "midpoint": 0.2827415466308594,
+      "radius_pp": 1.0120391845703125
+    },
+    "case": "Q980_0h_WC_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "02",
+    "image_ids": [
+      270
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.2827415466308594,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_0h_WC_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.274444580078125,
+      "b": 0.2709197998046875,
+      "midpoint": 0.27268218994140625,
+      "radius_pp": 0.176239013671875
+    },
+    "before": {
+      "a": 0.2928619384765625,
+      "b": 0.27262115478515625,
+      "midpoint": 0.2827415466308594,
+      "radius_pp": 1.0120391845703125
+    },
+    "case": "Q980_0h_WC_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 1048576.0,
+    "fold": "02",
+    "image_ids": [
+      270,
+      268
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.27268218994140625,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_0h_WC_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_0h_WC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.2846527099609375,
+      "b": 0.28696441650390625,
+      "midpoint": 0.2858085632324219,
+      "radius_pp": 0.1155853271484375
+    },
+    "before": {
+      "a": 0.2846527099609375,
+      "b": 0.28696441650390625,
+      "midpoint": 0.2858085632324219,
+      "radius_pp": 0.1155853271484375
+    },
+    "case": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "01",
+    "image_ids": [
+      708
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.2858085632324219,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.2846527099609375,
+      "b": 0.28696441650390625,
+      "midpoint": 0.2858085632324219,
+      "radius_pp": 0.1155853271484375
+    },
+    "before": {
+      "a": 0.2846527099609375,
+      "b": 0.28696441650390625,
+      "midpoint": 0.2858085632324219,
+      "radius_pp": 0.1155853271484375
+    },
+    "case": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "01",
+    "image_ids": [
+      708
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.2858085632324219,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.2805938720703125,
+      "b": 0.27927398681640625,
+      "midpoint": 0.2799339294433594,
+      "radius_pp": 0.0659942626953125
+    },
+    "before": {
+      "a": 0.2846527099609375,
+      "b": 0.28696441650390625,
+      "midpoint": 0.2858085632324219,
+      "radius_pp": 0.1155853271484375
+    },
+    "case": "Q980_9h_AC_Detail_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 629145.6,
+    "fold": "01",
+    "image_ids": [
+      708,
+      706
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.2799339294433594,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_9h_AC_Detail_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.201202392578125,
+      "b": 0.20527267456054688,
+      "midpoint": 0.20323753356933594,
+      "radius_pp": 0.20351409912109375
+    },
+    "before": {
+      "a": 0.201202392578125,
+      "b": 0.20527267456054688,
+      "midpoint": 0.20323753356933594,
+      "radius_pp": 0.20351409912109375
+    },
+    "case": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "01",
+    "image_ids": [
+      312
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.20323753356933594,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.201202392578125,
+      "b": 0.20527267456054688,
+      "midpoint": 0.20323753356933594,
+      "radius_pp": 0.20351409912109375
+    },
+    "before": {
+      "a": 0.201202392578125,
+      "b": 0.20527267456054688,
+      "midpoint": 0.20323753356933594,
+      "radius_pp": 0.20351409912109375
+    },
+    "case": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "01",
+    "image_ids": [
+      312
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.20323753356933594,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.1986541748046875,
+      "b": 0.20041275024414062,
+      "midpoint": 0.19953346252441406,
+      "radius_pp": 0.08792877197265625
+    },
+    "before": {
+      "a": 0.201202392578125,
+      "b": 0.20527267456054688,
+      "midpoint": 0.20323753356933594,
+      "radius_pp": 0.20351409912109375
+    },
+    "case": "Q980_9h_AC_Detail_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 1048576.0,
+    "fold": "01",
+    "image_ids": [
+      312,
+      310
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.19953346252441406,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_9h_AC_Detail_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.15594482421875,
+      "b": 0.1671600341796875,
+      "midpoint": 0.16155242919921875,
+      "radius_pp": 0.560760498046875
+    },
+    "before": {
+      "a": 0.15594482421875,
+      "b": 0.1671600341796875,
+      "midpoint": 0.16155242919921875,
+      "radius_pp": 0.560760498046875
+    },
+    "case": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "01",
+    "image_ids": [
+      702
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.16155242919921875,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.15594482421875,
+      "b": 0.1671600341796875,
+      "midpoint": 0.16155242919921875,
+      "radius_pp": 0.560760498046875
+    },
+    "before": {
+      "a": 0.15594482421875,
+      "b": 0.1671600341796875,
+      "midpoint": 0.16155242919921875,
+      "radius_pp": 0.560760498046875
+    },
+    "case": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 314572.8,
+    "fold": "01",
+    "image_ids": [
+      702
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.16155242919921875,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.169525146484375,
+      "b": 0.17563247680664062,
+      "midpoint": 0.1725788116455078,
+      "radius_pp": 0.30536651611328125
+    },
+    "before": {
+      "a": 0.15594482421875,
+      "b": 0.1671600341796875,
+      "midpoint": 0.16155242919921875,
+      "radius_pp": 0.560760498046875
+    },
+    "case": "Q980_9h_AC_Overview_Nital__Helios_NanoLab__10000",
+    "cost_proxy": 629145.6,
+    "fold": "01",
+    "image_ids": [
+      702,
+      700
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.1725788116455078,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_9h_AC_Overview_Nital",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.1630096435546875,
+      "b": 0.18805313110351562,
+      "midpoint": 0.17553138732910156,
+      "radius_pp": 1.2521743774414062
+    },
+    "before": {
+      "a": 0.1630096435546875,
+      "b": 0.18805313110351562,
+      "midpoint": 0.17553138732910156,
+      "radius_pp": 1.2521743774414062
+    },
+    "case": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "01",
+    "image_ids": [
+      306
+    ],
+    "policy": "conflict",
+    "prediction_fraction": 0.17553138732910156,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.1630096435546875,
+      "b": 0.18805313110351562,
+      "midpoint": 0.17553138732910156,
+      "radius_pp": 1.2521743774414062
+    },
+    "before": {
+      "a": 0.1630096435546875,
+      "b": 0.18805313110351562,
+      "midpoint": 0.17553138732910156,
+      "radius_pp": 1.2521743774414062
+    },
+    "case": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 524288.0,
+    "fold": "01",
+    "image_ids": [
+      306
+    ],
+    "policy": "first",
+    "prediction_fraction": 0.17553138732910156,
+    "purchase": false,
+    "requested": [
+      "bse_low"
+    ],
+    "roi": "Q980_9h_AC_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  },
+  {
+    "accepted": true,
+    "after": {
+      "a": 0.16876220703125,
+      "b": 0.18675613403320312,
+      "midpoint": 0.17775917053222656,
+      "radius_pp": 0.8996963500976562
+    },
+    "before": {
+      "a": 0.1630096435546875,
+      "b": 0.18805313110351562,
+      "midpoint": 0.17553138732910156,
+      "radius_pp": 1.2521743774414062
+    },
+    "case": "Q980_9h_AC_Overview_Vilella__Helios_NanoLab__10000",
+    "cost_proxy": 1048576.0,
+    "fold": "01",
+    "image_ids": [
+      306,
+      304
+    ],
+    "policy": "both",
+    "prediction_fraction": 0.17775917053222656,
+    "purchase": true,
+    "requested": [
+      "bse_low",
+      "se_low"
+    ],
+    "roi": "Q980_9h_AC_Overview_Vilella",
+    "sem": "Helios NanoLab",
+    "specimen": "Q980_9h_AC",
+    "voltage": 10000
+  }
+]

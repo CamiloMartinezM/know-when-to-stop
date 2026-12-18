@@ -1,0 +1,26 @@
+{
+  "bank": "d9401cf9fddbc1187bc8570ba43c0268ce3e235a3ddd6be17c2daa6f0c76dfa7",
+  "cohort": "starter",
+  "outputs": {
+    "decisions.csv": "f8334b3f3d8229c454e849d2c9f82f753d2a60ad823964a976bacff1c6a9f01e",
+    "reports.json": "dd18fb6042a18981247a040ebeddfe219066287ba842a11c61580188febdbad1"
+  },
+  "script": {
+    "configs/scale-v1.json": "b42e7fcb91263eec06c67984a6c7684d458e3dc099499d1c66a6cbd0ee4ebf29",
+    "src/common.py": "e0ee92a4bfb86718f849263f036cc8da0fb3428ab71b90ddb8f062585668d98f",
+    "src/controller.py": "a046bdfa928a257bc73ce7ebe64a3dd8ccc0ce10836a8a7e5f90b93a20fe36dd",
+    "src/decision.py": "529c755d3476c10425f6e20fd76fa74a3406115012f2ac7bcd8c02f636b99ce0",
+    "src/field_replay.py": "2f2017ad05daa7c6a7ee32be51a65d6189b88a36e0b13fee02b3642043a0fca1",
+    "src/measure.py": "66b2873b6df640a6495050ef83f1434d668d6508311c73587a899e0a6a258e81",
+    "src/observe.py": "c5d80c89f3a150f5b44d740528b62d5688e45db498694c48595bb9875e779ff7",
+    "src/scale_map.py": "4addad40cf7b805026a9febaa7dc6eb0f3b73090e23bb08d08375d0398d98862",
+    "src/scale_replay.py": "3e1abc94170ebb05a31c7ecbda0547eed9692578ff12e3776ef62817ec1b7261",
+    "src/scale_stop.py": "56eb672da8108eedc6c8c09f7138e406687f9c43846f6939466ab8fc84c345e3",
+    "study/data/episodes.json": "71ec0a4bab0b079d7f61c635b509d927f6ad8f5a6bdaa506a043ad717a456e91",
+    "study/data/starter/index.json": "badcc735e593e86c151793fbf076c57ab0be91b3e411b4387a674dd9b0a129cf",
+    "study/scale-consistency-plan.md": "cfbedb2b304bc46ff4b09d1521f67d3afad4d853c3f94e1464c5ca92a6d94325",
+    "study/scale-execution.md": "89c5fe7718ed8eaf06c5e1848d91f6444da3ffe0ef2009958a7b9a5928fa00b6",
+    "study/scale-plan.md": "fc83b9cc683e8d0fb9c4b3918b3490a7fec8df10889e863b2441fd694d10dfbf",
+    "vendor/starter/src/reliable_sem/core.py": "2a8b20db0f817f21ba424a316ee1467b0d6f1afc3da2375cacdd72c355d0eed2"
+  }
+}

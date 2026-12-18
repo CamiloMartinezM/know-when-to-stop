@@ -1,0 +1,15 @@
+{
+  "base": "9112ce5074d676bb20b12368dcddec49cf3d578478b9b2b920b3d49ff9427872",
+  "device": "cuda",
+  "episodes": "71ec0a4bab0b079d7f61c635b509d927f6ad8f5a6bdaa506a043ad717a456e91",
+  "fit": "8ad9d0ef9df6b6cda4d7204ce523fd7260e2682f260850bc6ea6ba5876474eae",
+  "frames": "469ef7850e22cda018cbd2a1cba53d03d91aec1a5b8769f5e72848277589ad4a",
+  "plan": "1b1d0114488469242c44ae88c85f9ce59206fd93f419c1cf7b9a791205793e8f",
+  "scripts": {
+    "scale_forecast.py": "7874614ed5584efe3ce9c52fe0752b7b2620b024e13507d021259e09a3f7c252",
+    "scale_map.py": "4addad40cf7b805026a9febaa7dc6eb0f3b73090e23bb08d08375d0398d98862",
+    "scale_predict.py": "014b79e1dbbf38d262c775ffa5cdf2b0b0eda61ba0fe2d5fe1db3078bb6a37d2",
+    "scale_slot_data.py": "3d22d3dcc72c9097556936bdbb7caf162e65c74693b0b8694c7e6ab9e16c732e",
+    "scale_slot_predict.py": "4845c98cf162ce49a3ff157caeb9b28683a8ebd762bfa738392280d7ccd6c749"
+  }
+}

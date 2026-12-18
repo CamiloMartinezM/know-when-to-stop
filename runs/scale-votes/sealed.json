@@ -1,0 +1,22 @@
+{
+  "bank": "d9401cf9fddbc1187bc8570ba43c0268ce3e235a3ddd6be17c2daa6f0c76dfa7",
+  "centres": "07421b6994a3c0ed949517b49d968e57146ea8d1eb5570f5e50d4568256fe350",
+  "code": "8ad0e7c9b462dc66d756e6a730c9b1109c2feb3522937e3f5d9e109bb697b98b",
+  "count": 133,
+  "guard": "7ff6dd0fed1169218f940444b0ecc01aa8e919a9d6c5d54903c4c35a2ab1073c",
+  "index": "028f291492a433b8ab451522fdc10ed79c472732825f313e93b50b5df5125e01",
+  "plan": "9a1438f2bebbe948cc12ae01ea5e899d1f518582ba87ee8d6768ec7f9b48b347",
+  "rankings": [
+    "g256_1701",
+    "g256_1702",
+    "g256_1703",
+    "g512_1701",
+    "g512_1702",
+    "g512_1703",
+    "mean256",
+    "mean512",
+    "mean",
+    "max",
+    "min"
+  ]
+}

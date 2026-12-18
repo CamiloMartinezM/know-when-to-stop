@@ -1,0 +1,11 @@
+{
+  "bank": "d9401cf9fddbc1187bc8570ba43c0268ce3e235a3ddd6be17c2daa6f0c76dfa7",
+  "code": "b7dba91681be6604eb71d218b94498f3abcca1e4790f4f1ef332ec787f2eb90a",
+  "outputs": {
+    "actions.csv": "95f3de1884a5e79fdccdcdb4f1db18ee4821a3d65a1dbafcd7ba1561e25899ed",
+    "masks.npz": "289c7a91d413647cc9b21d80218d7795d7574850026981283b00c55e0be83813",
+    "readings.csv": "028a30f0e84ee96047241dd426da2dca880244d29c49b872fd2af9e77a5b016d"
+  },
+  "plan": "e35e224a4471bdbcefc7422dcd4687747522ea3c68b77e271e3404a9d1c9da9a",
+  "starter_only": false
+}

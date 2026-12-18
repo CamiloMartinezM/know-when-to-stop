@@ -1,0 +1,10 @@
+{
+  "outputs": {
+    "images.npy": "b14ea4111ec778c14fb952d185649a366fe72f800f6f739ab796db537cc80f72",
+    "inventory.csv": "98039a37a529de95bb4e141cf07ece0da4814f962d347b5642647fc89c19d630",
+    "masks.npy": "a05c18902043073b20efd865f3fab2f9a7088196d4b77db00b7ec7f65e704346",
+    "train.csv": "1b3010eedac308c0c7443bc964ae344c2d3586c3e4ad7025f5d70db9fbc9ec70"
+  },
+  "scope": "48 starter crops",
+  "source": "6b51139548c53cf21bb40be8c5ccca586b0c73775244302d32ad7887a527862f"
+}
